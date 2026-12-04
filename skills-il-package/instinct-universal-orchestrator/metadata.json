@@ -1,0 +1,35 @@
+{
+  "name": "instinct-universal-orchestrator",
+  "version": "1.1.0",
+  "author": "Akiva5",
+  "category": "productivity",
+  "license": "MIT",
+  "display_name": {
+    "en": "Instinct Universal Orchestrator",
+    "he": "מתזמר אוניברסלי ל-Instinct"
+  },
+  "display_description": {
+    "en": "Orchestrate, audit, and configure the Instinct Zero-UI cloud AI agent (WhatsApp/iMessage/SMS) from your main companion AI or coding assistant—with bidirectional task routing, 5-layer zombie cleanup, and scheduled Trust Graduation Reviews.",
+    "he": "תזמור, ביקורת והגדרה של סוכן הענן Instinct (וואטסאפ/iMessage/SMS) מתוך כלי ה-AI המשלים או סביבת הקוד—כולל מטריצת ניתוב דו-כיוונית, ניקוי משימות זומבי ב-5 שכבות וביקורות אמון תקופתיות."
+  },
+  "tags": [
+    "instinct",
+    "orchestrator",
+    "whatsapp-agent",
+    "productivity",
+    "ai-governance",
+    "trust-review",
+    "bilingual",
+    "סוכן-ai",
+    "תזמור",
+    "פרודוקטיביות",
+    "אבטחה"
+  ],
+  "files": [
+    "SKILL.md",
+    "SKILL-he.md",
+    "README.md",
+    "metadata.json"
+  ]
+}
+
